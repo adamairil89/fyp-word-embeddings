@@ -4,6 +4,11 @@ An interactive evaluation dashboard and real-time sentiment/topic classification
 
 ---
 
+### Link to the web dashboard: 
+https://fyp-word-embeddings-dashboard.streamlit.app/
+
+---
+
 ## Project Overview
 
 This project investigates the performance, domain adaptability, and classification capabilities of three popular word embedding models:
