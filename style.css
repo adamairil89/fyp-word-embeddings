@@ -1,0 +1,5 @@
+.stWidget h3 {
+    text-align: center; /* Center align all h3 elements within columns */
+    font-size: 1.5rem; /* Adjust font size as desired */
+    font-weight: bold; /* Make titles bold (optional) */
+}

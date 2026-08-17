@@ -1,0 +1,6 @@
+﻿Domain,Best Word Embedding,Best Classifier
+Entertainment,FastText,Random Forest
+Literature,GloVe ,Random Forest
+News,GloVe ,Logistic Regression
+Social Media,Word2Vec,Random Forest
+Sports,GloVe ,Logistic Regression

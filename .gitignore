@@ -1,0 +1,24 @@
+# Virtual environment (Do not upload to GitHub)
+venv/
+.venv/
+env/
+
+# Python cache and byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Large binaries files
+word_embedding_model/
+*.bin
+*.npy
+
+# Unused python files
+prune_models.py
